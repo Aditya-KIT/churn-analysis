@@ -1,0 +1,224 @@
+table prod_Services
+	lineageTag: 69dd4e8e-6592-418d-9f9b-8c8d07e47581
+
+	column Customer_ID
+		dataType: string
+		lineageTag: 6718bb7d-7d45-4cea-8373-4097539ba556
+		summarizeBy: none
+		sourceColumn: Customer_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: 7d25a133-8c51-48c7-94b6-d01adf0b435d
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: 979a6016-2705-4698-94ac-2beb0e6a2632
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column Married
+		dataType: string
+		lineageTag: 27f97cc0-fd7b-4824-b276-9ecd64be64d6
+		summarizeBy: none
+		sourceColumn: Married
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: 0892d95d-a2e6-431e-9559-8c3e871d0383
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Number_of_Referrals
+		dataType: int64
+		formatString: 0
+		lineageTag: 019f01f6-5b7e-4b54-b15c-e74bc667dbc4
+		summarizeBy: sum
+		sourceColumn: Number_of_Referrals
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tenure_in_Months
+		dataType: int64
+		formatString: 0
+		lineageTag: 621193bd-68d4-49e4-963a-637cc2f9bd5d
+		summarizeBy: sum
+		sourceColumn: Tenure_in_Months
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value_Deal
+		dataType: string
+		lineageTag: 50d630d4-48f6-435f-8126-5644274ef82b
+		summarizeBy: none
+		sourceColumn: Value_Deal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Internet_Type
+		dataType: string
+		lineageTag: e7bd55e1-3920-4572-bb7e-3b161f765c7a
+		summarizeBy: none
+		sourceColumn: Internet_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contract
+		dataType: string
+		lineageTag: c92ccfde-48d0-449b-b018-0a36e16c8184
+		summarizeBy: none
+		sourceColumn: Contract
+
+		annotation SummarizationSetBy = Automatic
+
+	column Payment_Method
+		dataType: string
+		lineageTag: 9f76d20d-23fa-4f4a-b1d2-94701fb736fc
+		summarizeBy: none
+		sourceColumn: Payment_Method
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monthly_Charge
+		dataType: double
+		lineageTag: 0ebe1ee1-10a2-4086-ad9b-e01b7e3d31f3
+		summarizeBy: sum
+		sourceColumn: Monthly_Charge
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Charges
+		dataType: double
+		lineageTag: ce9852cc-486d-45f1-a9c4-67f9e4ebde71
+		summarizeBy: sum
+		sourceColumn: Total_Charges
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Refunds
+		dataType: double
+		lineageTag: a47153bf-9439-4a1a-bc04-e11aa0f6b1b7
+		summarizeBy: sum
+		sourceColumn: Total_Refunds
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Extra_Data_Charges
+		dataType: int64
+		formatString: 0
+		lineageTag: e25811e2-8e35-4c07-9201-7f06d0ab863f
+		summarizeBy: sum
+		sourceColumn: Total_Extra_Data_Charges
+
+		annotation SummarizationSetBy = Automatic
+
+	column Total_Long_Distance_Charges
+		dataType: double
+		lineageTag: f717901b-b262-4fc0-9ea3-41f8563e1012
+		summarizeBy: sum
+		sourceColumn: Total_Long_Distance_Charges
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Revenue
+		dataType: double
+		lineageTag: 79b91bce-7ce3-44df-97fb-078bf06dff3e
+		summarizeBy: sum
+		sourceColumn: Total_Revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Customer_Status
+		dataType: string
+		lineageTag: 51d0f9cc-9765-479b-a688-300b98a444e2
+		summarizeBy: none
+		sourceColumn: Customer_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Churn_Category
+		dataType: string
+		lineageTag: 590afe2f-7973-4e77-8e15-4d92081797cd
+		summarizeBy: none
+		sourceColumn: Churn_Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Churn_Reason
+		dataType: string
+		lineageTag: a44a7a86-1973-4ca1-883f-9b90ad65a100
+		summarizeBy: none
+		sourceColumn: Churn_Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Churn Status'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d6727b4-33b5-4004-bfef-0ada23f5d1fe
+		summarizeBy: sum
+		sourceColumn: Churn Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Monthly Charge Status'
+		dataType: string
+		lineageTag: fc5c17bd-3171-4b64-a0c0-d25368d0c694
+		summarizeBy: none
+		sourceColumn: Monthly Charge Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Services
+		dataType: string
+		lineageTag: 45fd12cd-da36-418a-8c56-78d7cebc0081
+		summarizeBy: none
+		sourceColumn: Services
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: b0929da7-46cb-40bd-82ed-e7130935bc32
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition prod_Services = m
+		mode: import
+		source =
+				let
+				    Source = #"churn_analysis prod_churn",
+				    #"Unpivoted Columns" = Table.UnpivotOtherColumns(Source, {"Customer_ID", "Gender", "Age", "Married", "State", "Number_of_Referrals", "Tenure_in_Months", "Value_Deal", "Internet_Type", "Contract", "Payment_Method", "Monthly_Charge", "Total_Charges", "Total_Refunds", "Total_Extra_Data_Charges", "Total_Long_Distance_Charges", "Total_Revenue", "Customer_Status", "Churn_Category", "Churn_Reason", "Churn Status", "Monthly Charge Status"}, "Attribute", "Value"),
+				    #"Renamed Columns" = Table.RenameColumns(#"Unpivoted Columns",{{"Attribute", "Services"}, {"Value", "Status"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "af20138323a6c87d68a5",
+  "position": {
+    "x": 924,
+    "y": 12,
+    "z": 13000,
+    "height": 80,
+    "width": 272,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "churn_analysis prod_churn"
+                    }
+                  },
+                  "Property": "Monthly Charge Status"
+                }
+              },
+              "queryRef": "churn_analysis prod_churn.Monthly Charge Status",
+              "nativeQueryRef": "Monthly Charge Range",
+              "active": true,
+              "displayName": "Monthly Charge Range"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

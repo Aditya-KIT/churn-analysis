@@ -1,0 +1,294 @@
+table Prediction
+	lineageTag: cd2f9841-ce34-4b9b-ac3f-5c113949debc
+
+	column Customer_ID
+		dataType: string
+		lineageTag: d4363d3d-0fb3-468b-9800-1ea31ad22832
+		summarizeBy: none
+		sourceColumn: Customer_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: cda98ec4-30ae-45b0-a521-906183e517ef
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: 87fd4c3c-7e00-49f1-b247-5349061a34e0
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column Married
+		dataType: string
+		lineageTag: 823ea868-96ec-489b-a6e7-582c9c2be9dc
+		summarizeBy: none
+		sourceColumn: Married
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: aa8012cf-fb6e-417a-8c86-e6312e3f4412
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Number_of_Referrals
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ca1e8a0-ef6d-4d7c-af3a-d67cd12c50bf
+		summarizeBy: sum
+		sourceColumn: Number_of_Referrals
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tenure_in_Months
+		dataType: int64
+		formatString: 0
+		lineageTag: 784049ad-6392-4880-a1eb-db32266220e7
+		summarizeBy: sum
+		sourceColumn: Tenure_in_Months
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value_Deal
+		dataType: string
+		lineageTag: 5fd74a77-531d-4466-94ba-96c436474b17
+		summarizeBy: none
+		sourceColumn: Value_Deal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Phone_Service
+		dataType: string
+		lineageTag: f4cd1286-5318-4ae1-8f73-074b47ed6ee7
+		summarizeBy: none
+		sourceColumn: Phone_Service
+
+		annotation SummarizationSetBy = Automatic
+
+	column Multiple_Lines
+		dataType: string
+		lineageTag: 0b1fa40b-0ed7-4a3e-a3f4-37d9ba5d01e9
+		summarizeBy: none
+		sourceColumn: Multiple_Lines
+
+		annotation SummarizationSetBy = Automatic
+
+	column Internet_Service
+		dataType: string
+		lineageTag: 7447ef2a-2323-49bb-867b-27780fcd53ee
+		summarizeBy: none
+		sourceColumn: Internet_Service
+
+		annotation SummarizationSetBy = Automatic
+
+	column Internet_Type
+		dataType: string
+		lineageTag: 10200cd6-bfe6-4f50-b076-b4314ad31e11
+		summarizeBy: none
+		sourceColumn: Internet_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Online_Security
+		dataType: string
+		lineageTag: b567ddd2-7a47-47c5-a0a6-122cbe0fc8ac
+		summarizeBy: none
+		sourceColumn: Online_Security
+
+		annotation SummarizationSetBy = Automatic
+
+	column Online_Backup
+		dataType: string
+		lineageTag: 5992b0f3-17df-42fe-9923-d93c744a9603
+		summarizeBy: none
+		sourceColumn: Online_Backup
+
+		annotation SummarizationSetBy = Automatic
+
+	column Device_Protection_Plan
+		dataType: string
+		lineageTag: 10c0ff93-4e50-4eb5-911e-d9fab80b82e8
+		summarizeBy: none
+		sourceColumn: Device_Protection_Plan
+
+		annotation SummarizationSetBy = Automatic
+
+	column Premium_Support
+		dataType: string
+		lineageTag: 9eb55f81-35ec-45c1-9f1c-074ac8670a5e
+		summarizeBy: none
+		sourceColumn: Premium_Support
+
+		annotation SummarizationSetBy = Automatic
+
+	column Streaming_TV
+		dataType: string
+		lineageTag: 78e12579-d231-4677-b9be-fd832ffc2968
+		summarizeBy: none
+		sourceColumn: Streaming_TV
+
+		annotation SummarizationSetBy = Automatic
+
+	column Streaming_Movies
+		dataType: string
+		lineageTag: 23502627-08f8-4435-bd20-dbd5322757db
+		summarizeBy: none
+		sourceColumn: Streaming_Movies
+
+		annotation SummarizationSetBy = Automatic
+
+	column Streaming_Music
+		dataType: string
+		lineageTag: 5ea2f8d9-7a7d-422c-91f2-85427047227f
+		summarizeBy: none
+		sourceColumn: Streaming_Music
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unlimited_Data
+		dataType: string
+		lineageTag: 96e57f0f-0006-440b-ace3-389d534246d6
+		summarizeBy: none
+		sourceColumn: Unlimited_Data
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contract
+		dataType: string
+		lineageTag: 23b358b1-32e1-486a-939f-934d77da983a
+		summarizeBy: none
+		sourceColumn: Contract
+
+		annotation SummarizationSetBy = Automatic
+
+	column Paperless_Billing
+		dataType: string
+		lineageTag: e0a58892-4743-4013-a20d-e768adc082d0
+		summarizeBy: none
+		sourceColumn: Paperless_Billing
+
+		annotation SummarizationSetBy = Automatic
+
+	column Payment_Method
+		dataType: string
+		lineageTag: ccd769d4-050d-44bd-9a26-c8bcd48b7849
+		summarizeBy: none
+		sourceColumn: Payment_Method
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monthly_Charge
+		dataType: double
+		lineageTag: 75cd965f-57ed-4744-ba9c-fda6d2fc5423
+		summarizeBy: sum
+		sourceColumn: Monthly_Charge
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Charges
+		dataType: double
+		lineageTag: f233c442-4a9a-4de6-a35f-c40c446602e3
+		summarizeBy: sum
+		sourceColumn: Total_Charges
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Refunds
+		dataType: double
+		lineageTag: 2defd875-d328-4d94-bd6a-124d1c5f5932
+		summarizeBy: sum
+		sourceColumn: Total_Refunds
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Extra_Data_Charges
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b10dd98-42cb-4723-b1fb-81e1fc4fb164
+		summarizeBy: sum
+		sourceColumn: Total_Extra_Data_Charges
+
+		annotation SummarizationSetBy = Automatic
+
+	column Total_Long_Distance_Charges
+		dataType: double
+		lineageTag: d3c60224-8209-4e0f-aed8-d4503d0817a0
+		summarizeBy: sum
+		sourceColumn: Total_Long_Distance_Charges
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total_Revenue
+		dataType: double
+		lineageTag: ef32bd80-d187-442d-852f-12a2d71597d2
+		summarizeBy: sum
+		sourceColumn: Total_Revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Customer_Status
+		dataType: string
+		lineageTag: 896dd782-b9ea-493f-9597-b406b9968945
+		summarizeBy: none
+		sourceColumn: Customer_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Churn_Category
+		dataType: string
+		lineageTag: a4f3b3a1-0229-41b5-bf0d-b6f22c4c26b1
+		summarizeBy: none
+		sourceColumn: Churn_Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Churn_Reason
+		dataType: string
+		lineageTag: 62a038b1-caf6-4a82-a879-a6515cdfc607
+		summarizeBy: none
+		sourceColumn: Churn_Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Status_Predicted
+		dataType: int64
+		formatString: 0
+		lineageTag: 11a28fce-22fc-47c4-a4af-fea0310a3b48
+		summarizeBy: sum
+		sourceColumn: Customer_Status_Predicted
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Prediction = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\asus\Desktop\Python Jupyter\Website Analysis\Prediction.csv"),[Delimiter=",", Columns=33, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Customer_ID", type text}, {"Gender", type text}, {"Age", Int64.Type}, {"Married", type text}, {"State", type text}, {"Number_of_Referrals", Int64.Type}, {"Tenure_in_Months", Int64.Type}, {"Value_Deal", type text}, {"Phone_Service", type text}, {"Multiple_Lines", type text}, {"Internet_Service", type text}, {"Internet_Type", type text}, {"Online_Security", type text}, {"Online_Backup", type text}, {"Device_Protection_Plan", type text}, {"Premium_Support", type text}, {"Streaming_TV", type text}, {"Streaming_Movies", type text}, {"Streaming_Music", type text}, {"Unlimited_Data", type text}, {"Contract", type text}, {"Paperless_Billing", type text}, {"Payment_Method", type text}, {"Monthly_Charge", type number}, {"Total_Charges", type number}, {"Total_Refunds", type number}, {"Total_Extra_Data_Charges", Int64.Type}, {"Total_Long_Distance_Charges", type number}, {"Total_Revenue", type number}, {"Customer_Status", type text}, {"Churn_Category", type text}, {"Churn_Reason", type text}, {"Customer_Status_Predicted", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

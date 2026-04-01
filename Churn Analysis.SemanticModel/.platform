@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Churn Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c05deb99-b0cf-4682-b70c-12335f642201"
+  }
+}

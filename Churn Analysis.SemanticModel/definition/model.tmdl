@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["churn_analysis prod_churn","tbl_Measures","mapping_AgeGrp","mapping_TenureGrp","prod_Services","Prediction"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'churn_analysis prod_churn'
+ref table tbl_Measures
+ref table mapping_AgeGrp
+ref table mapping_TenureGrp
+ref table prod_Services
+ref table Prediction
+
+ref cultureInfo en-US
+

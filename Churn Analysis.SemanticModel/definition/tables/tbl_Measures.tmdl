@@ -1,0 +1,52 @@
+table tbl_Measures
+	lineageTag: f02dd0b7-edbb-4e06-81f0-a66ecf511ab6
+
+	measure 'Total Customers' = COUNT('churn_analysis prod_churn'[Customer_ID])
+		formatString: #,0
+		lineageTag: 85792254-c8cf-4f80-9b81-a1fc699e6cad
+
+	measure 'New Joiners' = ```
+			CALCULATE(
+			    COUNT('churn_analysis prod_churn'[Customer_ID]), 
+			    'churn_analysis prod_churn'[Customer_Status] = "Joined"
+			)
+			```
+		formatString: 0
+		lineageTag: ad9820e4-d7b1-412d-b8aa-4d91d235247b
+
+	measure 'Total Churn' = ```
+			SUM('churn_analysis prod_churn'[Churn Status]) 
+			```
+		formatString: #,0
+		lineageTag: 2a9710d3-28ba-429e-b1c4-9fed57dc914f
+
+	measure 'Churn Rate' = [Total Churn] / [Total Customers]
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 62b841be-373d-4ce4-80f0-e748ee218dc2
+
+	measure 'Count Predicted Churner' = COUNT('Prediction'[Customer_ID])
+		formatString: 0
+		lineageTag: 1c464983-073c-4880-8d1c-457aec03f17a
+
+	measure 'Title Predicted Churner' = "COUNT OF PREDICTED CHURNERS : " & COUNT('Prediction'[Customer_ID])
+		lineageTag: 798a89de-c615-43f4-b10d-a8c25129bf2a
+
+	column Dummy
+		dataType: string
+		lineageTag: b1efe2a1-6c6a-4d6a-9c18-60a5f6904308
+		summarizeBy: none
+		sourceColumn: Dummy
+
+		annotation SummarizationSetBy = Automatic
+
+	partition tbl_Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Dummy = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Dummy", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

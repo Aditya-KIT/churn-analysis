@@ -1,0 +1,30 @@
+relationship b802ad02-60e5-7825-14f9-ea44ede631fa
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'churn_analysis prod_churn'.Age
+	toColumn: mapping_AgeGrp.Age
+
+relationship AutoDetected_09fda52b-9bb6-4c5b-ba36-80e8e4eef797
+	fromColumn: 'churn_analysis prod_churn'.Tenure_in_Months
+	toColumn: mapping_TenureGrp.Tenure_in_Months
+
+relationship AutoDetected_c923f712-ba5a-485d-9b22-573e524649c2
+	fromColumn: prod_Services.Customer_ID
+	toColumn: 'churn_analysis prod_churn'.Customer_ID
+
+relationship AutoDetected_1b6b74f0-0426-4958-a93d-a6bdbb88dcfb
+	isActive: false
+	fromColumn: prod_Services.Tenure_in_Months
+	toColumn: mapping_TenureGrp.Tenure_in_Months
+
+relationship AutoDetected_6b04ec9f-411d-4de3-9d38-4b6ac03eb525
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Prediction.Customer_ID
+	toColumn: 'churn_analysis prod_churn'.Customer_ID
+
+relationship AutoDetected_ff55854d-ecdf-45be-a6ab-91f9f0a3d6a0
+	isActive: false
+	fromColumn: Prediction.Tenure_in_Months
+	toColumn: mapping_TenureGrp.Tenure_in_Months
+

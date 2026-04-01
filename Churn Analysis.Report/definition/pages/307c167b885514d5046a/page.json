@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "307c167b885514d5046a",
+  "displayName": "Summary",
+  "displayOption": "ActualSize",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'GEOGRAPHIC (1).png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "GEOGRAPHIC_(1)3120310210251176.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Normal'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "f170a7334f1414b57f29",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "6c564d4969cdb93f43d4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "5163e1b00448e33985f5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "2e6f9863cab6948a8853",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "da75906414e96997aebb",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "2164e6d84bf4d13376ce",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "24888d4c737c0a9867ee",
+      "type": "DataFilter"
+    },
+    {
+      "source": "65325e99ab9e751245bc",
+      "target": "c22f98ec9cc387fe9eb8",
+      "type": "DataFilter"
+    }
+  ]
+}
